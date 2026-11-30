@@ -26,5 +26,5 @@ final class CodeSnifferInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'November 29 2026 11:57:57 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'November 30 2026 16:52:04 MST';
 }
