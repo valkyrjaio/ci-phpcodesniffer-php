@@ -19,12 +19,12 @@ final class CodeSnifferInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION = '26.3.103';
+    public const string VERSION = '26.3.104';
 
     /**
      * The CodeSniffer package version build datetime.
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'December 10 2026 21:02:09 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'December 11 2026 20:54:44 MST';
 }
