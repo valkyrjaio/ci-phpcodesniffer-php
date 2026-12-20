@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/phpcodesniffer/compare/v26.3.111...26.x)
+## [Unreleased](https://github.com/valkyrjaio/phpcodesniffer/compare/v26.3.112...26.x)
+
+## [v26.3.112](https://github.com/valkyrjaio/phpcodesniffer/compare/v26.3.111...v26.3.112) - 2026-12-20
+
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpcodesniffer-php/pull/446
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpcodesniffer-php/pull/447
 
 ## [v26.3.111](https://github.com/valkyrjaio/phpcodesniffer/compare/v26.3.110...v26.3.111) - 2026-12-19
 
