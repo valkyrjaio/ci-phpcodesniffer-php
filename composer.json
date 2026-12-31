@@ -17,7 +17,7 @@
   ],
   "require"           : {
     "php"                       : ">=8.4.27",
-    "squizlabs/php_codesniffer" : "^4.0.4",
+    "squizlabs/php_codesniffer" : "^4.0.5",
     "slevomat/coding-standard"  : "^8.32.1"
   },
   "autoload"          : {
